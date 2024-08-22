@@ -5,4 +5,4 @@
  - button to logout/disconnect from strava
 * Style individual cards
 * Right now hard coded for running - have option to choose different sport
-** MVP Running and Cycling
+* MVP Running and Cycling
