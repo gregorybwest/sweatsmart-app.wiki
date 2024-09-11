@@ -20,3 +20,5 @@ If user has no data, present message "To get suggested workouts, go on your firs
 
 Make sweatsmart a progressive webapp 
 
+Add icons for different sports
+
