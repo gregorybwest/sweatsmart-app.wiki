@@ -18,3 +18,5 @@ Workout card has single workout, Workouts list will have an array of cards
 
 If user has no data, present message "To get suggested workouts, go on your first {sport}"
 
+Make sweatsmart a progressive webapp 
+
