@@ -1,0 +1,1 @@
+on WorkoutCardList.tsx - loop through workout cards
