@@ -1,1 +1,1 @@
-[] if the user's most recent workout was a ride, display suggested rides 
+[] if the user's most recent workout was a ride, display suggested rides
